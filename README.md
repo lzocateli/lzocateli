@@ -97,10 +97,10 @@ Exemplos de código e materiais práticos dos meus artigos — projetos em .NET,
 <table width="100%">
   <thead><tr><th align="left">Categoria</th><th align="right">Total</th><th align="left">Distribuição</th><th align="right">Percentual</th></tr></thead>
   <tbody>
-  <tr><td>🌅 Manhã</td><td align="right">39 commits</td><td><code>███████░░░░░░░░░░░░░░░░░</code></td><td align="right">14.50%</td></tr>
-  <tr><td>☀️ Tarde</td><td align="right">86 commits</td><td><code>████████████████░░░░░░░░</code></td><td align="right">31.97%</td></tr>
-  <tr><td>🌆 Noite</td><td align="right">130 commits</td><td><code>████████████████████████</code></td><td align="right">48.33%</td></tr>
-  <tr><td>🌙 Madrugada</td><td align="right">14 commits</td><td><code>███░░░░░░░░░░░░░░░░░░░░░</code></td><td align="right">05.20%</td></tr>
+  <tr><td>🌅 Manhã</td><td align="right">42 commits</td><td><code>████████░░░░░░░░░░░░░░░░</code></td><td align="right">15.27%</td></tr>
+  <tr><td>☀️ Tarde</td><td align="right">89 commits</td><td><code>████████████████░░░░░░░░</code></td><td align="right">32.36%</td></tr>
+  <tr><td>🌆 Noite</td><td align="right">130 commits</td><td><code>████████████████████████</code></td><td align="right">47.27%</td></tr>
+  <tr><td>🌙 Madrugada</td><td align="right">14 commits</td><td><code>███░░░░░░░░░░░░░░░░░░░░░</code></td><td align="right">05.09%</td></tr>
   </tbody>
 </table>
 
@@ -127,17 +127,17 @@ Exemplos de código e materiais práticos dos meus artigos — projetos em .NET,
 <table width="100%">
   <thead><tr><th align="left">Categoria</th><th align="right">Total</th><th align="left">Distribuição</th><th align="right">Percentual</th></tr></thead>
   <tbody>
-  <tr><td>Domingo</td><td align="right">42 commits</td><td><code>███████████████████░░░░░</code></td><td align="right">15.61%</td></tr>
-  <tr><td>Segunda-feira</td><td align="right">32 commits</td><td><code>██████████████░░░░░░░░░░</code></td><td align="right">11.90%</td></tr>
-  <tr><td>Terça-feira</td><td align="right">36 commits</td><td><code>████████████████░░░░░░░░</code></td><td align="right">13.38%</td></tr>
-  <tr><td>Quarta-feira</td><td align="right">54 commits</td><td><code>████████████████████████</code></td><td align="right">20.07%</td></tr>
-  <tr><td>Quinta-feira</td><td align="right">34 commits</td><td><code>███████████████░░░░░░░░░</code></td><td align="right">12.64%</td></tr>
-  <tr><td>Sexta-feira</td><td align="right">40 commits</td><td><code>██████████████████░░░░░░</code></td><td align="right">14.87%</td></tr>
-  <tr><td>Sábado</td><td align="right">31 commits</td><td><code>██████████████░░░░░░░░░░</code></td><td align="right">11.52%</td></tr>
+  <tr><td>Domingo</td><td align="right">42 commits</td><td><code>███████████████████░░░░░</code></td><td align="right">15.27%</td></tr>
+  <tr><td>Segunda-feira</td><td align="right">32 commits</td><td><code>██████████████░░░░░░░░░░</code></td><td align="right">11.64%</td></tr>
+  <tr><td>Terça-feira</td><td align="right">36 commits</td><td><code>████████████████░░░░░░░░</code></td><td align="right">13.09%</td></tr>
+  <tr><td>Quarta-feira</td><td align="right">54 commits</td><td><code>████████████████████████</code></td><td align="right">19.64%</td></tr>
+  <tr><td>Quinta-feira</td><td align="right">34 commits</td><td><code>███████████████░░░░░░░░░</code></td><td align="right">12.36%</td></tr>
+  <tr><td>Sexta-feira</td><td align="right">40 commits</td><td><code>██████████████████░░░░░░</code></td><td align="right">14.55%</td></tr>
+  <tr><td>Sábado</td><td align="right">37 commits</td><td><code>████████████████░░░░░░░░</code></td><td align="right">13.45%</td></tr>
   </tbody>
 </table>
 
-<sub>⏳ Atualizado em 05/12/2026 00:21:58 -03 · janela móvel de 12 meses</sub>
+<sub>⏳ Atualizado em 06/12/2026 00:22:59 -03 · janela móvel de 12 meses</sub>
 
 <!-- PROFILE-STATS:END -->
 
