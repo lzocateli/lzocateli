@@ -137,7 +137,7 @@ Exemplos de código e materiais práticos dos meus artigos — projetos em .NET,
   </tbody>
 </table>
 
-<sub>⏳ Atualizado em 01/01/2027 00:24:17 -03 · janela móvel de 12 meses</sub>
+<sub>⏳ Atualizado em 02/01/2027 00:20:49 -03 · janela móvel de 12 meses</sub>
 
 <!-- PROFILE-STATS:END -->
 
